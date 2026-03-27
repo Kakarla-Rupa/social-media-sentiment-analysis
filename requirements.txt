@@ -1,0 +1,8 @@
+streamlit
+pandas
+nltk
+vaderSentiment
+praw
+matplotlib
+wordcloud
+python-dotenv
